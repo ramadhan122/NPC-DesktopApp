@@ -1,0 +1,19 @@
+body{
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: transparent;
+    -webkit-app-region: drag;
+}
+
+#sprite{
+    width: 510px;
+    height: 510px;
+    background-image:url(../assets/Spritesheet.png);
+    background-repeat: no-repeat;
+
+    image-rendering: pixelated;
+    -webkit-app-region: drag;
+}
